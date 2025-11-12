@@ -1,0 +1,58 @@
+#btn1:hover{
+     background-color: green;
+}
+#btn2:hover{
+     background-color: green;
+}
+#btn3:hover{
+     background-color: green;
+}
+#btn4:hover{
+     background-color: green;
+}
+#btn5:hover{
+     background-color: green;
+}
+
+
+
+#imgfood {
+  transition: transform 0.3s ease; /* Apply smooth transition */
+}
+
+#imgfood:hover {
+  transform: scale(0.9); /* Scale up by 10% */
+  cursor: grab;
+}
+
+.cart-panel {
+  width: 100%;          /* default for small screens */
+  height: 100vh;
+  z-index: 1050;
+  transition: width 0.3s ease;
+  transform: translateX(0);
+}
+
+.cart-panel.hidden {
+  transform: translateX(100%);
+}
+/* For medium (≥768px) and up, apply 22vw */
+@media (min-width: 768px) {
+  .cart-panel {
+    width: 22vw;
+  }
+}
+.close:hover{
+   color:rgb(171, 94, 94);
+   border-color: red;
+   cursor: pointer;
+}
+.btnCheckout{
+     width:100%;
+    transition: width 0.3s ease;
+}
+@media (min-width:768px){
+     .btnCheckout{
+          width: 19vw;
+     }
+}
